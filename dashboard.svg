@@ -19,16 +19,12 @@
 <rect x="44" y="326" width="13" height="13" fill="#acafff" rx="4"/>
 <text x="68" y="341" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="23" fill="#f4f5ff">TypeScript</text>
 <text x="68" y="380" font-family="Consolas,monospace" font-weight="400" font-size="22" fill="#acafff">12  /  60%</text>
-<rect x="651.2" y="266" width="199.4" height="21" fill="#84e6cc" rx="5"/>
+<rect x="651.2" y="266" width="250" height="21" fill="#84e6cc" rx="5"/>
 <rect x="298" y="326" width="13" height="13" fill="#84e6cc" rx="4"/>
 <text x="322" y="341" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="23" fill="#f4f5ff">JavaScript</text>
-<text x="322" y="380" font-family="Consolas,monospace" font-weight="400" font-size="22" fill="#84e6cc">4  /  20%</text>
-<rect x="853.6" y="266" width="148.8" height="21" fill="#ffbc89" rx="5"/>
+<text x="322" y="380" font-family="Consolas,monospace" font-weight="400" font-size="22" fill="#84e6cc">5  /  25%</text>
+<rect x="904.2" y="266" width="148.8" height="21" fill="#ffbc89" rx="5"/>
 <rect x="552" y="326" width="13" height="13" fill="#ffbc89" rx="4"/>
 <text x="576" y="341" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="23" fill="#f4f5ff">HTML</text>
 <text x="576" y="380" font-family="Consolas,monospace" font-weight="400" font-size="22" fill="#ffbc89">3  /  15%</text>
-<rect x="1005.4000000000001" y="266" width="47.6" height="21" fill="#929eb9" rx="5"/>
-<rect x="806" y="326" width="13" height="13" fill="#929eb9" rx="4"/>
-<text x="830" y="341" font-family="Segoe UI,Arial,sans-serif" font-weight="500" font-size="23" fill="#f4f5ff">Other</text>
-<text x="830" y="380" font-family="Consolas,monospace" font-weight="400" font-size="22" fill="#929eb9">1  /  5%</text>
 </svg>
