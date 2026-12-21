@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 246" width="1080" height="246">
+<title>Aleam Nguyen · Full-stack developer</title>
+<style>.signal{stroke-dasharray:5 320;animation:flow 15s linear infinite}@keyframes flow{to{stroke-dashoffset:-650}}@media(prefers-reduced-motion:reduce){.signal{animation:none}}</style>
+<rect width="1080" height="246" rx="18" fill="#102928"/>
+<g fill="none" stroke="#84d7ba" stroke-width="1.4">
+<path opacity="0.22" d="M 480 265 C 640 255 615 12 810 86 S 1050 22 1120 -36"/>
+<path opacity="0.24" d="M 489 265 C 647 248 625 21 817 90 S 1054 29 1120 -29"/>
+<path opacity="0.26" d="M 498 265 C 654 241 635 30 824 94 S 1058 36 1120 -22"/>
+<path opacity="0.27" d="M 507 265 C 661 234 645 39 831 98 S 1062 43 1120 -15"/>
+<path opacity="0.29" d="M 516 265 C 668 227 655 48 838 102 S 1066 50 1120 -8"/>
+<path opacity="0.31" d="M 525 265 C 675 220 665 57 845 106 S 1070 57 1120 -1"/>
+<path opacity="0.33" d="M 534 265 C 682 213 675 66 852 110 S 1074 64 1120 6"/>
+<path opacity="0.35" d="M 543 265 C 689 206 685 75 859 114 S 1078 71 1120 13"/>
+<path opacity="0.36" d="M 552 265 C 696 199 695 84 866 118 S 1082 78 1120 20"/>
+<path opacity="0.38" d="M 561 265 C 703 192 705 93 873 122 S 1086 85 1120 27"/>
+<path opacity="0.40" d="M 570 265 C 710 185 715 102 880 126 S 1090 92 1120 34"/>
+<path opacity="0.42" d="M 579 265 C 717 178 725 111 887 130 S 1094 99 1120 41"/>
+<path opacity="0.44" d="M 588 265 C 724 171 735 120 894 134 S 1098 106 1120 48"/>
+<path opacity="0.45" d="M 597 265 C 731 164 745 129 901 138 S 1102 113 1120 55"/>
+<path opacity="0.47" d="M 606 265 C 738 157 755 138 908 142 S 1106 120 1120 62"/>
+<path opacity="0.49" d="M 615 265 C 745 150 765 147 915 146 S 1110 127 1120 69"/>
+<path opacity="0.51" d="M 624 265 C 752 143 775 156 922 150 S 1114 134 1120 76"/>
+<path opacity="0.53" d="M 633 265 C 759 136 785 165 929 154 S 1118 141 1120 83"/>
+<path opacity="0.54" d="M 642 265 C 766 129 795 174 936 158 S 1122 148 1120 90"/>
+<path opacity="0.56" d="M 651 265 C 773 122 805 183 943 162 S 1126 155 1120 97"/>
+<path opacity="0.58" d="M 660 265 C 780 115 815 192 950 166 S 1130 162 1120 104"/>
+<path opacity="0.60" d="M 669 265 C 787 108 825 201 957 170 S 1134 169 1120 111"/>
+<path opacity="0.62" d="M 678 265 C 794 101 835 210 964 174 S 1138 176 1120 118"/>
+<path opacity="0.63" d="M 687 265 C 801 94 845 219 971 178 S 1142 183 1120 125"/>
+<path opacity="0.65" d="M 696 265 C 808 87 855 228 978 182 S 1146 190 1120 132"/>
+<path opacity="0.67" d="M 705 265 C 815 80 865 237 985 186 S 1150 197 1120 139"/>
+<path opacity="0.69" d="M 714 265 C 822 73 875 246 992 190 S 1154 204 1120 146"/>
+<path opacity="0.71" d="M 723 265 C 829 66 885 255 999 194 S 1158 211 1120 153"/>
+<path class="signal" stroke="#d4ffe8" stroke-width="3" stroke-linecap="round" d="M 588 265 C 724 171 735 120 894 134 S 1098 106 1120 48"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="54" y="67" font-family="monospace" font-size="18" letter-spacing="4" fill="#9ee1c4">ALEAMZ</text><text x="50" y="146" font-weight="700" font-size="70" letter-spacing="-3" fill="#f5f7ed">Aleam Nguyen</text><text x="54" y="196" font-size="26" fill="#c4dbd3">Full-stack developer</text></g>
+</svg>
