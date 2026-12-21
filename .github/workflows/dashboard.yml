@@ -18,7 +18,20 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Render public repository statistics
-        run: node dashboard.cjs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api --paginate --slurp 'users/AleamZ/repos?type=owner&per_page=100' > "$RUNNER_TEMP/repos.json"
+          node <<'NODE'
+          const fs = require('node:fs');
+          const render = require('./dashboard.cjs');
+          const data = JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/repos.json', 'utf8'));
+          const repos = data.flat().filter(r => r.private === false && r.owner.login === 'AleamZ');
+          if (!repos.length) throw Error('Expected public repositories');
+          console.log('Public repositories:', repos.length);
+          fs.writeFileSync('dashboard.svg', render(repos, new Date().toISOString().slice(0,10)));
+          NODE
       - name: Publish only the generated SVG
         run: |
           git add -- dashboard.svg
