@@ -1,16 +1,5 @@
-![Aleam Nguyen — Full-stack developer](./banner.svg)
+<img width="100%" src="./overview.svg" alt="Aleam Nguyen — Full-stack developer based in Ho Chi Minh City, Vietnam. I build tools for exploring code, planning content and sharing music.">
 
-I build tools that help people understand code and manage creative work. I’m based in Ho Chi Minh City, Vietnam.
+<p align="center"><a href="https://github.com/AleamZ/GenFlow"><img width="32.6%" src="./genflow.svg" alt="GenFlow — Code dependency explorer with TypeScript and ts-morph"></a> <a href="https://github.com/AleamZ/Postly"><img width="32.6%" src="./postly.svg" alt="Postly — Local content planner with React, Express and SQLite"></a> <a href="https://github.com/AleamZ/Music-Together"><img width="32.6%" src="./music.svg" alt="Music Together — Listen together with Next.js and Supabase"></a></p>
 
-[Portfolio ↗](https://www.aleamz.info.vn) &nbsp; · &nbsp; [All repositories ↗](https://github.com/AleamZ?tab=repositories)
-
-## Selected work
-
-**[GenFlow](https://github.com/AleamZ/GenFlow)** &nbsp; · &nbsp; `TypeScript` &nbsp; `ts-morph`  
-Explore a JavaScript or TypeScript codebase as an interactive graph. Follow a function across files to see which modules depend on it.
-
-**[Postly](https://github.com/AleamZ/Postly)** &nbsp; · &nbsp; `React` &nbsp; `Express` &nbsp; `SQLite`  
-Plan and manage social posts on your own computer. A local MCP server lets you connect your writing tools to the same workspace.
-
-**[Music Together](https://github.com/AleamZ/Music-Together)** &nbsp; · &nbsp; `Next.js` &nbsp; `Supabase`  
-A web app for listening to music together.
+<p align="center"><a href="https://www.aleamz.info.vn"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/AleamZ?tab=repositories">All repositories ↗</a></p>

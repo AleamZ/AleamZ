@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="478" viewBox="0 0 1100 478">
+<style>@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}.peak{animation:lift 5s ease-in-out infinite}@media(prefers-reduced-motion:reduce){.peak{animation:none}}</style>
+<defs>
+<radialGradient id="light">
+<stop stop-color="#343066"/>
+<stop offset="1" stop-color="#10141d"/>
+</radialGradient>
+</defs>
+<rect width="1100" height="478" rx="24" fill="#10141d"/>
+<ellipse cx="822" cy="195" rx="277" ry="194" fill="url(#light)"/>
+<path d="M52 72l16 -32h10l-16 32z M73 72l16 -32h10L83 72z" stroke="#acafff" stroke-width="0" fill="#acafff" stroke-linejoin="round"/>
+<text x="116" y="62" font-family="Consolas,monospace" font-size="21" font-weight="400" letter-spacing="1" fill="#f4f5ff">ALEAMZ</text>
+<text x="48" y="171" font-family="Segoe UI,Arial,sans-serif" font-size="74" font-weight="700" letter-spacing="-3" fill="#f4f5ff">Aleam Nguyen</text>
+<text x="52" y="225" font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="500" letter-spacing="-0.8" fill="#acafff">Full-stack developer</text>
+<text x="53" y="284" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" letter-spacing="0" fill="#b1b9ca">I build tools for exploring code, planning</text>
+<text x="53" y="317" font-family="Segoe UI,Arial,sans-serif" font-size="24" font-weight="400" letter-spacing="0" fill="#b1b9ca">content and sharing music.</text>
+<circle cx="60" cy="365" r="5" fill="#84e6cc"/>
+<text x="77" y="371" font-family="Consolas,monospace" font-size="17" font-weight="400" letter-spacing="1" fill="#b1b9ca">HO CHI MINH CITY, VN</text>
+<path d="M561 150l226 116 M561 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M608 150l226 116 M608 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M655 150l226 116 M655 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M702 150l226 116 M702 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M749 150l226 116 M749 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M796 150l226 116 M796 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M843 150l226 116 M843 266l226 -116" stroke="#33374d" stroke-width="0.7" fill="none" stroke-linejoin="round"/>
+<path d="M821 136l-43 21v32l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M821 136l43 21v32l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M821 136l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M775 157l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M775 157l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M775 157l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M867 157l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M867 157l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M867 157l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M729 179l-43 21v35l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M729 179l43 21v35l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M729 179l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M821 130l-43 21v84l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M821 130l43 21v84l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M821 130l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M913 180l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M913 180l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M913 180l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M683 203l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M683 203l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M683 203l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M775 152l-43 21v85l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M775 152l43 21v85l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M775 152l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M867 153l-43 21v84l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M867 153l43 21v84l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M867 153l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M959 203l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M959 203l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M959 203l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M637 227l-43 21v33l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M637 227l43 21v33l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M637 227l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M729 175l-43 21v85l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M729 175l43 21v85l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M729 175l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<g class="peak">
+<path d="M821 105l-43 21v155l43 22z" stroke="#10141d" stroke-width="1.4" fill="#359e95" stroke-linejoin="round"/>
+<path d="M821 105l43 21v155l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#66dabc" stroke-linejoin="round"/>
+<path d="M821 105l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#beffef" stroke-linejoin="round"/>
+</g>
+<path d="M913 176l-43 21v84l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M913 176l43 21v84l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M913 176l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M1005 226l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M1005 226l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M1005 226l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M683 249l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M683 249l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M683 249l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M775 198l-43 21v85l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M775 198l43 21v85l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M775 198l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M867 198l-43 21v85l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M867 198l43 21v85l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M867 198l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M959 249l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M959 249l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M959 249l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M729 272l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M729 272l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M729 272l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M821 221l-43 21v85l43 22z" stroke="#10141d" stroke-width="1.4" fill="#5c60bd" stroke-linejoin="round"/>
+<path d="M821 221l43 21v85l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#8389e6" stroke-linejoin="round"/>
+<path d="M821 221l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#c4c7ff" stroke-linejoin="round"/>
+<path d="M913 271l-43 21v35l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M913 271l43 21v35l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M913 271l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M775 295l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M775 295l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M775 295l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M867 295l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M867 295l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M867 295l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M821 318l-43 21v34l43 22z" stroke="#10141d" stroke-width="1.4" fill="#333b73" stroke-linejoin="round"/>
+<path d="M821 318l43 21v34l-43 22z" stroke="#10141d" stroke-width="1.4" fill="#485395" stroke-linejoin="round"/>
+<path d="M821 318l43 21 -43 22 -43 -22z" stroke="#10141d" stroke-width="1.4" fill="#676fb9" stroke-linejoin="round"/>
+<path d="M52 413H1048" stroke="#333a4b" stroke-width="1" fill="none" stroke-linejoin="round"/>
+<text x="52" y="456" font-family="Consolas,monospace" font-size="19" font-weight="400" letter-spacing="1" fill="#f4f5ff">SELECTED WORK</text>
+<text x="927" y="456" font-family="Consolas,monospace" font-size="17" font-weight="400" letter-spacing="1" fill="#acafff">01  —  03</text>
+</svg>

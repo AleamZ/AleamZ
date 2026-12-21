@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="242" viewBox="0 0 324 242">
+<g transform="translate(-388 -482)">
+<rect x="390" y="484" width="320" height="238" rx="14" fill="#191f2c" stroke="#333a4b"/>
+<text x="411" y="520" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#84e6cc">02</text>
+<rect x="478" y="506" width="82" height="53" rx="5" fill="#1c3439" stroke="#84e6cc"/>
+<rect x="489" y="518" width="26" height="5" rx="2" fill="#84e6cc" stroke="none"/>
+<path d="M489 534h58m-58 9h40" stroke="#84e6cc" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="512" y="517" width="82" height="53" rx="5" fill="#1c3439" stroke="#84e6cc"/>
+<rect x="523" y="529" width="26" height="5" rx="2" fill="#84e6cc" stroke="none"/>
+<path d="M523 545h58m-58 9h40" stroke="#84e6cc" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<rect x="546" y="528" width="82" height="53" rx="5" fill="#1c3439" stroke="#84e6cc"/>
+<rect x="557" y="540" width="26" height="5" rx="2" fill="#84e6cc" stroke="none"/>
+<path d="M557 556h58m-58 9h40" stroke="#84e6cc" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<text x="410" y="626" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#f4f5ff">Postly</text>
+<text x="410" y="659" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#b1b9ca">Local content planner</text>
+<text x="410" y="697" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#84e6cc">React / Express / SQLite</text>
+</g>
+</svg>

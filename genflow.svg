@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="242" viewBox="0 0 324 242">
+<g transform="translate(-50 -482)">
+<rect x="52" y="484" width="320" height="238" rx="14" fill="#191f2c" stroke="#333a4b"/>
+<text x="73" y="520" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#acafff">01</text>
+<path d="M139 544L211 513L285 544L211 575Z" stroke="#acafff" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<circle cx="90" cy="545" r="0" fill="#acafff"/>
+<path d="M139 544H285 M211 513V575" stroke="#acafff" stroke-width="2" fill="none" stroke-linejoin="round"/>
+<circle cx="231" cy="545" r="0" fill="#acafff"/>
+<circle cx="139" cy="544" r="9" fill="#10141d"/>
+<circle cx="139" cy="544" r="6" fill="#acafff"/>
+<circle cx="211" cy="513" r="9" fill="#10141d"/>
+<circle cx="211" cy="513" r="6" fill="#acafff"/>
+<circle cx="285" cy="544" r="9" fill="#10141d"/>
+<circle cx="285" cy="544" r="6" fill="#acafff"/>
+<circle cx="211" cy="575" r="9" fill="#10141d"/>
+<circle cx="211" cy="575" r="6" fill="#acafff"/>
+<circle cx="211" cy="544" r="9" fill="#10141d"/>
+<circle cx="211" cy="544" r="6" fill="#acafff"/>
+<text x="72" y="626" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#f4f5ff">GenFlow</text>
+<text x="72" y="659" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#b1b9ca">Code dependency explorer</text>
+<text x="72" y="697" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#acafff">TypeScript / ts-morph</text>
+</g>
+</svg>

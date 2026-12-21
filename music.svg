@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="324" height="242" viewBox="0 0 324 242">
+<g transform="translate(-726 -482)">
+<rect x="728" y="484" width="320" height="238" rx="14" fill="#191f2c" stroke="#333a4b"/>
+<text x="749" y="520" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#ffbc89">03</text>
+<rect x="789" y="540.5" width="4" height="9" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="796" y="526.5074281867726" width="4" height="36.98514362645491" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="803" y="516.0413859309607" width="4" height="57.917228138078535" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="810" y="511.5233019983108" width="4" height="66.9533960033784" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="817" y="513.5317342648628" width="4" height="62.93653147027421" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="824" y="520.6755179118094" width="4" height="48.64896417638133" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="831" y="530.1157399660106" width="4" height="29.768520067978987" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="838" y="538.5563123256479" width="4" height="12.88737534870426" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="845" y="537.6340112156272" width="4" height="14.731977568745602" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="852" y="537.5480957467839" width="4" height="14.903808506432222" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="859" y="539.5904453381389" width="4" height="10.819109323722188" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="866" y="534.1063790901931" width="4" height="21.787241819613797" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="873" y="530.0129611741578" width="4" height="29.974077651684475" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="880" y="529.9091195722259" width="4" height="30.18176085554812" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="887" y="535.0126814941267" width="4" height="19.974637011746683" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="894" y="536.3370942170782" width="4" height="17.325811565843647" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="901" y="524.5332666281365" width="4" height="40.93346674372708" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="908" y="513.9551034508714" width="4" height="62.08979309825712" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="915" y="507.86981948022685" width="4" height="74.26036103954624" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="922" y="508.35029323659876" width="4" height="73.29941352680247" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="929" y="515.5730772703371" width="4" height="58.85384545932577" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="936" y="527.7341384192463" width="4" height="34.53172316150745" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="943" y="539.3874023253594" width="4" height="11.225195349281297" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="950" y="527.4047910244726" width="4" height="35.19041795105488" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="957" y="520.1801405136642" width="4" height="49.63971897267152" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="964" y="518.9428807669997" width="4" height="52.11423846600061" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="971" y="522.9619835251301" width="4" height="44.076032949739755" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="978" y="529.8764177834191" width="4" height="30.247164433161693" rx="2" fill="#ffbc89" stroke="none"/>
+<rect x="985" y="536.5660685724013" width="4" height="16.867862855197508" rx="2" fill="#ffbc89" stroke="none"/>
+<text x="748" y="626" font-family="Segoe UI,Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="-0.5" fill="#f4f5ff">Music Together</text>
+<text x="748" y="659" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" letter-spacing="0" fill="#b1b9ca">Listen to music together</text>
+<text x="748" y="697" font-family="Consolas,monospace" font-size="16" font-weight="400" letter-spacing="1" fill="#ffbc89">Next.js / Supabase</text>
+</g>
+</svg>
